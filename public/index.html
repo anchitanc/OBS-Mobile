@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>OBS Mobile Cam — Phone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="sender">
+  <div id="insecure" class="banner hidden">
+    Camera access needs HTTPS. Open this page via
+    <b>https://&lt;your-pc-ip&gt;:3443</b> and accept the security warning.
+  </div>
+
+  <div class="preview-wrap">
+    <video id="preview" autoplay playsinline muted></video>
+    <div id="status" class="status">Idle</div>
+  </div>
+
+  <div class="controls">
+    <div class="row">
+      <label for="camera">Camera</label>
+      <select id="camera"></select>
+    </div>
+    <div class="row">
+      <label for="resolution">Quality</label>
+      <select id="resolution">
+        <option value="640x480">480p</option>
+        <option value="1280x720" selected>720p</option>
+        <option value="1920x1080">1080p</option>
+      </select>
+    </div>
+    <div class="row checkbox">
+      <label for="mic">Send microphone audio</label>
+      <input type="checkbox" id="mic" checked />
+    </div>
+
+    <button id="start" class="btn primary">Start camera</button>
+    <button id="stop" class="btn" disabled>Stop</button>
+  </div>
+
+  <script src="sender.js"></script>
+</body>
+</html>
